@@ -11791,6 +11791,22 @@
     "sekai_singer": "巡音ルカ,星乃一歌,天馬咲希,望月穂波,日野森志歩",
     "detail_fetched": true
   },
+  "ラプラスショコラ": {
+    "wiki_id": "ed898e61ec",
+    "group": "MORE MORE JUMP！",
+    "difficulty": {
+      "easy": "6",
+      "normal": "12",
+      "hard": "18",
+      "expert": "25",
+      "master": "30",
+      "append": "-"
+    },
+    "lyricist": "Kai",
+    "composer": "Kai",
+    "sekai_singer": "初音ミク,花里みのり,桐谷遥,桃井愛莉,日野森雫",
+    "detail_fetched": true
+  },
   "どんな結末がお望みだい？": {
     "wiki_id": "de408f6e84",
     "group": "ワンダーランズ×ショウタイム",
