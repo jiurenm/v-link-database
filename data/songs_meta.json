@@ -8,7 +8,7 @@
       "hard": "16",
       "expert": "22",
       "master": "26",
-      "append": "25"
+      "append": "26"
     },
     "lyricist": "kz",
     "composer": "kz",
@@ -23,7 +23,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "27",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "さつき が てんこもり",
@@ -55,7 +55,7 @@
       "normal": "15",
       "hard": "22",
       "expert": "30",
-      "master": "35",
+      "master": "35+",
       "append": "-"
     },
     "lyricist": "cosMo＠暴走P",
@@ -71,7 +71,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "halyosy",
@@ -87,8 +87,8 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "27",
-      "append": "-"
+      "master": "28",
+      "append": "27"
     },
     "lyricist": "市瀬るぽ",
     "composer": "市瀬るぽ",
@@ -103,8 +103,8 @@
       "normal": "11",
       "hard": "17",
       "expert": "24",
-      "master": "29",
-      "append": "28"
+      "master": "29+",
+      "append": "29"
     },
     "lyricist": "みきとP",
     "composer": "みきとP",
@@ -134,9 +134,9 @@
       "easy": "9",
       "normal": "14",
       "hard": "19",
-      "expert": "28",
-      "master": "32",
-      "append": "34"
+      "expert": "29",
+      "master": "33",
+      "append": "33+"
     },
     "lyricist": "DECO*27",
     "composer": "DECO*27",
@@ -199,7 +199,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "30"
     },
     "lyricist": "Reol",
@@ -215,7 +215,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "27",
-      "master": "32",
+      "master": "32+",
       "append": "-"
     },
     "lyricist": "nyanyannya（大天才P）",
@@ -231,7 +231,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "28"
     },
     "lyricist": "ぬゆり",
@@ -247,7 +247,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "日向電工",
@@ -263,8 +263,8 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "27",
-      "append": "25"
+      "master": "27+",
+      "append": "26"
     },
     "lyricist": "Junky",
     "composer": "Junky",
@@ -279,7 +279,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "31",
+      "master": "32",
       "append": "-"
     },
     "lyricist": null,
@@ -296,7 +296,7 @@
       "hard": "17",
       "expert": "23",
       "master": "28",
-      "append": "28"
+      "append": "29"
     },
     "lyricist": "バルーン",
     "composer": "バルーン",
@@ -327,7 +327,7 @@
       "normal": "10",
       "hard": "17",
       "expert": "22",
-      "master": "26",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "ササノマリイ",
@@ -407,7 +407,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "26",
-      "master": "30",
+      "master": "31",
       "append": "-"
     },
     "lyricist": "まふまふ",
@@ -423,7 +423,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "28"
     },
     "lyricist": "DECO*27",
@@ -439,8 +439,8 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "29",
-      "append": "29"
+      "master": "29+",
+      "append": "29+"
     },
     "lyricist": "Mitchie M",
     "composer": "Giga & Mitchie M",
@@ -487,7 +487,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "23",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "Dixie Flatline",
@@ -503,7 +503,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "Neru",
@@ -519,7 +519,7 @@
       "normal": "14",
       "hard": "18",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "31"
     },
     "lyricist": "カンザキイオリ",
@@ -551,7 +551,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "ナユタン星人",
@@ -583,7 +583,7 @@
       "normal": "14",
       "hard": "19",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "じん",
@@ -599,7 +599,7 @@
       "normal": "11",
       "hard": "18",
       "expert": "26",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "q*Left",
@@ -616,7 +616,7 @@
       "hard": "17",
       "expert": "24",
       "master": "29",
-      "append": "31"
+      "append": "30+"
     },
     "lyricist": "Mitchie M",
     "composer": "Mitchie M",
@@ -631,7 +631,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "すりぃ",
@@ -647,7 +647,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "OSTER project",
@@ -696,7 +696,7 @@
       "hard": "16",
       "expert": "23",
       "master": "28",
-      "append": "27"
+      "append": "26+"
     },
     "lyricist": "みきとP",
     "composer": "みきとP",
@@ -728,7 +728,7 @@
       "hard": "17",
       "expert": "26",
       "master": "30",
-      "append": "31"
+      "append": "31+"
     },
     "lyricist": "じん",
     "composer": "じん",
@@ -759,7 +759,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "syudou",
@@ -775,7 +775,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "27",
+      "master": "28",
       "append": "-"
     },
     "lyricist": "はるまきごはん",
@@ -791,7 +791,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -807,8 +807,8 @@
       "normal": "11",
       "hard": "17",
       "expert": "24",
-      "master": "29",
-      "append": "25"
+      "master": "29+",
+      "append": "25+"
     },
     "lyricist": "Neru",
     "composer": "Neru",
@@ -823,7 +823,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": null,
@@ -840,7 +840,7 @@
       "hard": "18",
       "expert": "26",
       "master": "31",
-      "append": "30"
+      "append": "30+"
     },
     "lyricist": "ナユタン星人",
     "composer": "ナユタン星人",
@@ -855,7 +855,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "wowaka",
@@ -871,7 +871,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "wowaka",
@@ -887,7 +887,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "ピノキオピー",
@@ -903,7 +903,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "23",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "n-buna",
@@ -919,7 +919,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "R Sound Design",
@@ -935,7 +935,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "22",
-      "master": "26",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "koyori",
@@ -951,7 +951,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "OSTER project",
@@ -983,7 +983,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "30"
     },
     "lyricist": "Eve",
@@ -999,7 +999,7 @@
       "normal": "14",
       "hard": "19",
       "expert": "27",
-      "master": "31",
+      "master": "32",
       "append": "-"
     },
     "lyricist": null,
@@ -1015,7 +1015,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "22",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "40mP",
@@ -1031,7 +1031,7 @@
       "normal": "10",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "sasakure.UK",
@@ -1047,7 +1047,7 @@
       "normal": "14",
       "hard": "20",
       "expert": "26",
-      "master": "32",
+      "master": "32+",
       "append": "31"
     },
     "lyricist": "黒うさ",
@@ -1063,7 +1063,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "23",
-      "master": "26",
+      "master": "26+",
       "append": "29"
     },
     "lyricist": "Crusher P",
@@ -1079,7 +1079,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "和田たけあき(くらげP)",
@@ -1095,7 +1095,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "和田たけあき",
@@ -1111,8 +1111,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "23",
-      "master": "28",
-      "append": "30"
+      "master": "28+",
+      "append": "30+"
     },
     "lyricist": "EZFG",
     "composer": "EZFG",
@@ -1143,7 +1143,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "wowaka",
@@ -1159,7 +1159,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "れをる",
@@ -1175,8 +1175,8 @@
       "normal": "12",
       "hard": "16",
       "expert": "23",
-      "master": "28",
-      "append": "26"
+      "master": "29",
+      "append": "27"
     },
     "lyricist": "40mP",
     "composer": "40mP",
@@ -1191,7 +1191,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "32"
     },
     "lyricist": "q*Left",
@@ -1207,8 +1207,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "30",
-      "append": "31"
+      "master": "30+",
+      "append": "31+"
     },
     "lyricist": "ユジー",
     "composer": "ユジー",
@@ -1223,7 +1223,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "164",
@@ -1239,7 +1239,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "29",
+      "master": "30",
       "append": "-"
     },
     "lyricist": "れをる",
@@ -1255,7 +1255,7 @@
       "normal": "14",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "キノシタ",
@@ -1270,8 +1270,8 @@
       "easy": "9",
       "normal": "14",
       "hard": "19",
-      "expert": "28",
-      "master": "32",
+      "expert": "29",
+      "master": "32+",
       "append": "35"
     },
     "lyricist": "いるかアイス",
@@ -1303,8 +1303,8 @@
       "normal": "11",
       "hard": "16",
       "expert": "22",
-      "master": "28",
-      "append": "28"
+      "master": "28+",
+      "append": "27+"
     },
     "lyricist": "YASUHIRO(康寛)",
     "composer": "YASUHIRO(康寛)",
@@ -1319,7 +1319,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "柊キライ",
@@ -1351,8 +1351,8 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
-      "append": "29"
+      "master": "28+",
+      "append": "29+"
     },
     "lyricist": "梅とら",
     "composer": "梅とら",
@@ -1383,7 +1383,7 @@
       "normal": "14",
       "hard": "20",
       "expert": "30",
-      "master": "34",
+      "master": "35",
       "append": "-"
     },
     "lyricist": "GAiA",
@@ -1415,7 +1415,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "30"
     },
     "lyricist": "Eve",
@@ -1431,7 +1431,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "23",
-      "master": "27",
+      "master": "28",
       "append": "-"
     },
     "lyricist": null,
@@ -1448,7 +1448,7 @@
       "hard": "17",
       "expert": "25",
       "master": "28",
-      "append": "26"
+      "append": "25+"
     },
     "lyricist": "とあ",
     "composer": "とあ",
@@ -1464,7 +1464,7 @@
       "hard": "16",
       "expert": "23",
       "master": "27",
-      "append": "28"
+      "append": "28+"
     },
     "lyricist": "164",
     "composer": "164",
@@ -1479,7 +1479,7 @@
       "normal": "12",
       "hard": "19",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "シノ",
@@ -1495,7 +1495,7 @@
       "normal": "11",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "Ayase",
@@ -1511,7 +1511,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "27",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "Ayase",
@@ -1527,8 +1527,8 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "29",
-      "append": "29"
+      "master": "30",
+      "append": "29+"
     },
     "lyricist": "Ayase",
     "composer": "Ayase",
@@ -1559,7 +1559,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "22",
-      "master": "26",
+      "master": "27",
       "append": "-"
     },
     "lyricist": "Junky",
@@ -1575,8 +1575,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
-      "append": "27"
+      "master": "29+",
+      "append": "27+"
     },
     "lyricist": "想太",
     "composer": "想太",
@@ -1591,7 +1591,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "doriko",
@@ -1607,7 +1607,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "30"
     },
     "lyricist": "加賀（ネギシャワーＰ）",
@@ -1623,8 +1623,8 @@
       "normal": "14",
       "hard": "19",
       "expert": "27",
-      "master": "32",
-      "append": "33"
+      "master": "32+",
+      "append": "34"
     },
     "lyricist": "sasakure.UK",
     "composer": "sasakure.UK",
@@ -1639,8 +1639,8 @@
       "normal": "11",
       "hard": "15",
       "expert": "22",
-      "master": "26",
-      "append": "24"
+      "master": "27",
+      "append": "24+"
     },
     "lyricist": null,
     "composer": null,
@@ -1655,7 +1655,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "煮ル果実",
@@ -1671,7 +1671,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "夏代孝明",
@@ -1687,8 +1687,8 @@
       "normal": "11",
       "hard": "17",
       "expert": "25",
-      "master": "29",
-      "append": "28"
+      "master": "29+",
+      "append": "28+"
     },
     "lyricist": "ポリスピカデリー",
     "composer": "ポリスピカデリー",
@@ -1703,8 +1703,8 @@
       "normal": "14",
       "hard": "20",
       "expert": "29",
-      "master": "35",
-      "append": "35"
+      "master": "35+",
+      "append": "35+"
     },
     "lyricist": "kemu",
     "composer": "kemu",
@@ -1719,8 +1719,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "31",
-      "append": "32"
+      "master": "31+",
+      "append": "33"
     },
     "lyricist": "kemu",
     "composer": "kemu",
@@ -1767,8 +1767,8 @@
       "normal": "14",
       "hard": "19",
       "expert": "27",
-      "master": "31",
-      "append": "33"
+      "master": "31+",
+      "append": "33+"
     },
     "lyricist": "じん",
     "composer": "じん",
@@ -1783,7 +1783,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "Aqu3ra",
@@ -1799,7 +1799,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "キノシタ",
@@ -1815,8 +1815,8 @@
       "normal": "14",
       "hard": "19",
       "expert": "27",
-      "master": "32",
-      "append": "34"
+      "master": "32+",
+      "append": "34+"
     },
     "lyricist": "じん",
     "composer": "じん",
@@ -1831,7 +1831,7 @@
       "normal": "11",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "伊東 健人",
@@ -1863,7 +1863,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "有機酸",
@@ -1879,7 +1879,7 @@
       "normal": "11",
       "hard": "15",
       "expert": "22",
-      "master": "26",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "ピコン",
@@ -1895,7 +1895,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "27",
+      "master": "27+",
       "append": "29"
     },
     "lyricist": "Eve",
@@ -1911,7 +1911,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "kuma(alfred)",
@@ -1927,7 +1927,7 @@
       "normal": "14",
       "hard": "19",
       "expert": "26",
-      "master": "33",
+      "master": "33+",
       "append": "-"
     },
     "lyricist": "Neru",
@@ -1942,8 +1942,8 @@
       "easy": "9",
       "normal": "14",
       "hard": "23",
-      "expert": "31",
-      "master": "35",
+      "expert": "32",
+      "master": "36",
       "append": "-"
     },
     "lyricist": "cosMo@暴走P",
@@ -1959,7 +1959,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "かいりきベア",
@@ -1975,7 +1975,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "28",
-      "master": "32",
+      "master": "33",
       "append": "-"
     },
     "lyricist": "kemu",
@@ -1991,8 +1991,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
-      "append": "31"
+      "master": "29+",
+      "append": "31+"
     },
     "lyricist": "すりぃ",
     "composer": "すりぃ",
@@ -2007,8 +2007,8 @@
       "normal": "11",
       "hard": "18",
       "expert": "25",
-      "master": "28",
-      "append": "29"
+      "master": "29",
+      "append": "29+"
     },
     "lyricist": "takamatt",
     "composer": "takamatt",
@@ -2039,7 +2039,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "ユリイ・カノン",
@@ -2055,7 +2055,7 @@
       "normal": "11",
       "hard": "18",
       "expert": "26",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "MIMI",
@@ -2087,7 +2087,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "24",
-      "master": "26",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "藤原 基央",
@@ -2102,7 +2102,7 @@
       "easy": "9",
       "normal": "13",
       "hard": "17",
-      "expert": "25",
+      "expert": "26",
       "master": "29",
       "append": "-"
     },
@@ -2119,7 +2119,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "オゾン",
@@ -2182,8 +2182,8 @@
       "easy": "9",
       "normal": "14",
       "hard": "20",
-      "expert": "28",
-      "master": "33",
+      "expert": "29",
+      "master": "34",
       "append": "-"
     },
     "lyricist": "cosMo@暴走P",
@@ -2199,7 +2199,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "Misumi",
@@ -2231,7 +2231,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "40mP",
@@ -2247,8 +2247,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "28",
-      "append": "29"
+      "master": "28+",
+      "append": "29+"
     },
     "lyricist": "TOKOTOKO",
     "composer": "TOKOTOKO",
@@ -2311,7 +2311,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "せきこみごはん",
@@ -2327,7 +2327,7 @@
       "normal": "12",
       "hard": "19",
       "expert": "26",
-      "master": "32",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "ぬゆり",
@@ -2359,7 +2359,7 @@
       "normal": "14",
       "hard": "19",
       "expert": "27",
-      "master": "33",
+      "master": "33+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -2375,7 +2375,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "てにをは",
@@ -2391,7 +2391,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "orange",
@@ -2407,7 +2407,7 @@
       "normal": "14",
       "hard": "17",
       "expert": "24",
-      "master": "27",
+      "master": "27+",
       "append": "27"
     },
     "lyricist": "みきとP",
@@ -2423,7 +2423,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "ピコン",
@@ -2438,8 +2438,8 @@
       "easy": "9",
       "normal": "15",
       "hard": "23",
-      "expert": "31",
-      "master": "35",
+      "expert": "32",
+      "master": "36",
       "append": "-"
     },
     "lyricist": "-",
@@ -2455,7 +2455,7 @@
       "normal": "15",
       "hard": "23",
       "expert": "31",
-      "master": "36",
+      "master": "36+",
       "append": "-"
     },
     "lyricist": "-",
@@ -2471,7 +2471,7 @@
       "normal": "15",
       "hard": "23",
       "expert": "30",
-      "master": "35",
+      "master": "36",
       "append": "-"
     },
     "lyricist": "-",
@@ -2503,7 +2503,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "煮ル果実",
@@ -2519,7 +2519,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "蝶々P",
@@ -2551,7 +2551,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -2583,7 +2583,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "25",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "きくお",
@@ -2600,7 +2600,7 @@
       "hard": "18",
       "expert": "24",
       "master": "29",
-      "append": "30"
+      "append": "29"
     },
     "lyricist": "Chinozo",
     "composer": "Chinozo",
@@ -2631,7 +2631,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "すこやか大聖堂",
@@ -2663,8 +2663,8 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "28",
-      "append": "28"
+      "master": "28+",
+      "append": "28+"
     },
     "lyricist": "Eve",
     "composer": "Eve",
@@ -2679,7 +2679,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "Eve",
@@ -2695,7 +2695,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "Peter B, Ary W, Josh K, David M, & Stella M",
@@ -2711,7 +2711,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "26",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "emon(Tes.)・Tudiken",
@@ -2759,7 +2759,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "26",
+      "master": "26+",
       "append": "25"
     },
     "lyricist": "バルーン",
@@ -2791,7 +2791,7 @@
       "normal": "14",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "33"
     },
     "lyricist": "ハチ",
@@ -2855,7 +2855,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "yanagi",
@@ -2871,8 +2871,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "29",
-      "append": "32"
+      "master": "29+",
+      "append": "32+"
     },
     "lyricist": "まらしぃ",
     "composer": "まらしぃ、堀江晶太(kemu)",
@@ -2903,7 +2903,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "牛肉",
@@ -2967,7 +2967,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "24",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "くじら",
@@ -2983,7 +2983,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "ピノキオピー",
@@ -2999,7 +2999,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "27",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "Mitchie M",
@@ -3015,7 +3015,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -3064,7 +3064,7 @@
       "hard": "16",
       "expert": "23",
       "master": "27",
-      "append": "26"
+      "append": "26+"
     },
     "lyricist": "DECO*27",
     "composer": "DECO*27",
@@ -3095,7 +3095,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "キタニタツヤ / はるまきごはん",
@@ -3143,7 +3143,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "23",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "羽生まゐご",
@@ -3239,7 +3239,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "28",
-      "master": "32",
+      "master": "32+",
       "append": "-"
     },
     "lyricist": "れるりり",
@@ -3255,7 +3255,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "28",
-      "master": "33",
+      "master": "34",
       "append": "-"
     },
     "lyricist": "sasakure.UK",
@@ -3271,7 +3271,7 @@
       "normal": "11",
       "hard": "15",
       "expert": "22",
-      "master": "26",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "n-buna",
@@ -3335,7 +3335,7 @@
       "normal": "14",
       "hard": "18",
       "expert": "27",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "nyanyannya（大天才P）",
@@ -3367,7 +3367,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "ナナホシ管弦楽団",
@@ -3383,7 +3383,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "sasakure.UK",
@@ -3399,8 +3399,8 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "29",
-      "append": "29"
+      "master": "29+",
+      "append": "29+"
     },
     "lyricist": "23.exe",
     "composer": "23.exe",
@@ -3415,7 +3415,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "Ponchi♪",
@@ -3431,7 +3431,7 @@
       "normal": "11",
       "hard": "15",
       "expert": "21",
-      "master": "26",
+      "master": "27",
       "append": "-"
     },
     "lyricist": "古川本舗",
@@ -3447,7 +3447,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "27",
-      "master": "32",
+      "master": "32+",
       "append": "-"
     },
     "lyricist": "sasakure.UK",
@@ -3480,7 +3480,7 @@
       "hard": "18",
       "expert": "25",
       "master": "31",
-      "append": "31"
+      "append": "31+"
     },
     "lyricist": "wotaku",
     "composer": "wotaku",
@@ -3512,7 +3512,7 @@
       "hard": "17",
       "expert": "23",
       "master": "27",
-      "append": "30"
+      "append": "30+"
     },
     "lyricist": "獅子志司",
     "composer": "獅子志司",
@@ -3527,7 +3527,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "32"
     },
     "lyricist": "DECO*27",
@@ -3575,7 +3575,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "ツミキ",
@@ -3592,7 +3592,7 @@
       "hard": "16",
       "expert": "23",
       "master": "27",
-      "append": "28"
+      "append": "28+"
     },
     "lyricist": "アゴアニキ",
     "composer": "アゴアニキ",
@@ -3623,7 +3623,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "すりぃ",
@@ -3655,7 +3655,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "40mP",
@@ -3688,7 +3688,7 @@
       "hard": "19",
       "expert": "25",
       "master": "29",
-      "append": "29"
+      "append": "30"
     },
     "lyricist": "Orangestar",
     "composer": "Orangestar",
@@ -3752,7 +3752,7 @@
       "hard": "15",
       "expert": "22",
       "master": "26",
-      "append": "24"
+      "append": "23"
     },
     "lyricist": "nogumi",
     "composer": "nogumi",
@@ -3767,7 +3767,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "R Sound Design",
@@ -3815,7 +3815,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "buzzG",
@@ -3831,8 +3831,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "31",
-      "append": "33"
+      "master": "31+",
+      "append": "34"
     },
     "lyricist": "れるりり",
     "composer": "れるりり",
@@ -3847,7 +3847,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "ガルナ（オワタP）",
@@ -3863,7 +3863,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "otetsu",
@@ -3879,7 +3879,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "HoneyWorks",
@@ -3928,7 +3928,7 @@
       "hard": "18",
       "expert": "26",
       "master": "31",
-      "append": "32"
+      "append": "32+"
     },
     "lyricist": "ピノキオピー",
     "composer": "ピノキオピー",
@@ -3959,7 +3959,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "23",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "赤乃わい",
@@ -3976,7 +3976,7 @@
       "hard": "17",
       "expert": "23",
       "master": "28",
-      "append": "28"
+      "append": "28+"
     },
     "lyricist": "遼遼",
     "composer": "遼遼",
@@ -4007,7 +4007,7 @@
       "normal": "14",
       "hard": "21",
       "expert": "30",
-      "master": "35",
+      "master": "36",
       "append": "-"
     },
     "lyricist": "ピノキオピー",
@@ -4039,7 +4039,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "さつき が てんこもり",
@@ -4055,7 +4055,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "黒うさ",
@@ -4087,7 +4087,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "八王子P/q*Left",
@@ -4103,7 +4103,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "22",
-      "master": "26",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "Heavenz",
@@ -4118,7 +4118,7 @@
       "easy": "9",
       "normal": "12",
       "hard": "18",
-      "expert": "25",
+      "expert": "26",
       "master": "30",
       "append": "-"
     },
@@ -4136,7 +4136,7 @@
       "hard": "18",
       "expert": "26",
       "master": "30",
-      "append": "31"
+      "append": "32"
     },
     "lyricist": "栗山夕璃（蜂屋ななし）",
     "composer": "栗山夕璃（蜂屋ななし）",
@@ -4152,7 +4152,7 @@
       "hard": "15",
       "expert": "22",
       "master": "26",
-      "append": "25"
+      "append": "24"
     },
     "lyricist": "n-buna",
     "composer": "n-buna",
@@ -4184,7 +4184,7 @@
       "hard": "17",
       "expert": "24",
       "master": "29",
-      "append": "30"
+      "append": "30+"
     },
     "lyricist": "halyosy",
     "composer": "halyosy",
@@ -4199,7 +4199,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "SEVENTHLINKS",
@@ -4215,7 +4215,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "23",
-      "master": "26",
+      "master": "25",
       "append": "-"
     },
     "lyricist": "CircusP",
@@ -4231,7 +4231,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "27",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "まらしぃ",
@@ -4247,7 +4247,7 @@
       "normal": "14",
       "hard": "20",
       "expert": "29",
-      "master": "32",
+      "master": "33+",
       "append": "-"
     },
     "lyricist": "南ノ南",
@@ -4263,7 +4263,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "A4。",
@@ -4279,7 +4279,7 @@
       "normal": "11",
       "hard": "16",
       "expert": "23",
-      "master": "26",
+      "master": "25",
       "append": "-"
     },
     "lyricist": "CircusP",
@@ -4311,7 +4311,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "23",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": null,
@@ -4439,7 +4439,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "25",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "椎名もた",
@@ -4470,8 +4470,8 @@
       "easy": "9",
       "normal": "15",
       "hard": "23",
-      "expert": "31",
-      "master": "37",
+      "expert": "32",
+      "master": "37+",
       "append": "-"
     },
     "lyricist": "cosMo@暴走P",
@@ -4487,7 +4487,7 @@
       "normal": "14",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "TOKOTOKO（西沢さんP）",
@@ -4711,7 +4711,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "halyosy",
@@ -4727,7 +4727,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "ゆうゆ",
@@ -4791,7 +4791,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "27",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "れをる",
@@ -4839,7 +4839,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "いよわ",
@@ -4903,7 +4903,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "mothy",
@@ -4967,7 +4967,7 @@
       "normal": "12",
       "hard": "20",
       "expert": "27",
-      "master": "32",
+      "master": "32+",
       "append": "-"
     },
     "lyricist": "Last Note.",
@@ -4999,7 +4999,7 @@
       "normal": "14",
       "hard": "19",
       "expert": "27",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "Adeliae",
@@ -5047,7 +5047,7 @@
       "normal": "14",
       "hard": "23",
       "expert": "31",
-      "master": "37",
+      "master": "37+",
       "append": "-"
     },
     "lyricist": "gcmstyle（アンメルツP）",
@@ -5079,7 +5079,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "Misumi",
@@ -5095,7 +5095,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "Nem",
@@ -5111,7 +5111,7 @@
       "normal": "13",
       "hard": "20",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "きさら",
@@ -5239,7 +5239,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "23",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "雪乃イト",
@@ -5272,7 +5272,7 @@
       "hard": "18",
       "expert": "24",
       "master": "28",
-      "append": "27"
+      "append": "28"
     },
     "lyricist": "一二三",
     "composer": "40mP",
@@ -5351,7 +5351,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "27",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "なみぐる",
@@ -5367,7 +5367,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "Rulmry.",
@@ -5479,7 +5479,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "Ayase",
@@ -5495,7 +5495,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "27",
-      "master": "32",
+      "master": "32+",
       "append": "-"
     },
     "lyricist": "サツキ",
@@ -5527,7 +5527,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "無力P",
@@ -5560,7 +5560,7 @@
       "hard": "19",
       "expert": "25",
       "master": "29",
-      "append": "32"
+      "append": "32+"
     },
     "lyricist": "じん",
     "composer": "じん",
@@ -5576,7 +5576,7 @@
       "hard": "19",
       "expert": "25",
       "master": "29",
-      "append": "26"
+      "append": "26+"
     },
     "lyricist": "halyosy",
     "composer": "halyosy",
@@ -5847,8 +5847,8 @@
       "normal": "13",
       "hard": "17",
       "expert": "22",
-      "master": "26",
-      "append": "27"
+      "master": "27",
+      "append": "27+"
     },
     "lyricist": "とあ",
     "composer": "とあ",
@@ -6055,7 +6055,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "22",
-      "master": "25",
+      "master": "25+",
       "append": "-"
     },
     "lyricist": "カンザキイオリ",
@@ -6183,7 +6183,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "19 -iku-",
@@ -6200,7 +6200,7 @@
       "hard": "21",
       "expert": "30",
       "master": "32",
-      "append": "35"
+      "append": "35+"
     },
     "lyricist": "-",
     "composer": "ぬゆり",
@@ -6247,7 +6247,7 @@
       "normal": "12",
       "hard": "19",
       "expert": "27",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "宮守文学",
@@ -6279,8 +6279,8 @@
       "normal": "14",
       "hard": "21",
       "expert": "30",
-      "master": "33",
-      "append": "37"
+      "master": "33+",
+      "append": "37+"
     },
     "lyricist": "-",
     "composer": "みそみぃる",
@@ -6360,7 +6360,7 @@
       "hard": "20",
       "expert": "27",
       "master": "31",
-      "append": "30"
+      "append": "30+"
     },
     "lyricist": "OSTER project",
     "composer": "OSTER project",
@@ -6407,7 +6407,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "椎乃味醂",
@@ -6424,7 +6424,7 @@
       "hard": "18",
       "expert": "26",
       "master": "29",
-      "append": "30"
+      "append": "30+"
     },
     "lyricist": "ゆうゆ",
     "composer": "ゆうゆ",
@@ -6631,8 +6631,8 @@
       "normal": "14",
       "hard": "19",
       "expert": "26",
-      "master": "29",
-      "append": "32"
+      "master": "29+",
+      "append": "33"
     },
     "lyricist": "なきゃむりゃ",
     "composer": "なきゃむりゃ",
@@ -6647,7 +6647,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "こめだわら×R Sound Design",
@@ -6679,7 +6679,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "Twinfield",
@@ -6759,7 +6759,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "29"
     },
     "lyricist": "Kanaria",
@@ -6775,7 +6775,7 @@
       "normal": "15",
       "hard": "23",
       "expert": "31",
-      "master": "34",
+      "master": "34+",
       "append": "37"
     },
     "lyricist": "Ponchi♪",
@@ -6791,7 +6791,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "32",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "Shu",
@@ -6887,7 +6887,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "30",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "ゴジマジＰ",
@@ -6919,8 +6919,8 @@
       "normal": "13",
       "hard": "18",
       "expert": "28",
-      "master": "31",
-      "append": "34"
+      "master": "31+",
+      "append": "34+"
     },
     "lyricist": "Neru",
     "composer": "Neru",
@@ -6935,7 +6935,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "27",
-      "master": "32",
+      "master": "32+",
       "append": "-"
     },
     "lyricist": "いよわ",
@@ -6983,8 +6983,8 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "30",
-      "append": "31"
+      "master": "30+",
+      "append": "31+"
     },
     "lyricist": "ナユタン星人",
     "composer": "ナユタン星人",
@@ -6999,7 +6999,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "29",
       "append": "-"
     },
     "lyricist": "ナナホシ管弦楽団",
@@ -7015,7 +7015,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "ふわりP",
@@ -7031,7 +7031,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "27"
     },
     "lyricist": "春野",
@@ -7063,7 +7063,7 @@
       "normal": "12",
       "hard": "19",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "阿修",
@@ -7127,8 +7127,8 @@
       "normal": "15",
       "hard": "23",
       "expert": "31",
-      "master": "34",
-      "append": "37"
+      "master": "34+",
+      "append": "37+"
     },
     "lyricist": "cosMo@暴走P",
     "composer": "cosMo@暴走P",
@@ -7191,7 +7191,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "MARETU",
@@ -7240,7 +7240,7 @@
       "hard": "19",
       "expert": "27",
       "master": "31",
-      "append": "33"
+      "append": "33+"
     },
     "lyricist": "夏代孝明",
     "composer": "夏代孝明",
@@ -7255,7 +7255,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "30"
     },
     "lyricist": "niki",
@@ -7447,7 +7447,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -7559,7 +7559,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "25",
-      "master": "31",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "ゆちゃP",
@@ -7575,7 +7575,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "23",
-      "master": "27",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "Azari",
@@ -7592,7 +7592,7 @@
       "hard": "20",
       "expert": "29",
       "master": "33",
-      "append": "36"
+      "append": "37"
     },
     "lyricist": "かめりあ",
     "composer": "かめりあ",
@@ -7607,7 +7607,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "27",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "なきそ",
@@ -7687,7 +7687,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "石風呂",
@@ -7719,7 +7719,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "25",
-      "master": "30",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "香椎モイミ",
@@ -7736,7 +7736,7 @@
       "hard": "17",
       "expert": "24",
       "master": "28",
-      "append": "27"
+      "append": "27+"
     },
     "lyricist": "羽生まゐご",
     "composer": "羽生まゐご",
@@ -7880,7 +7880,7 @@
       "hard": "19",
       "expert": "27",
       "master": "31",
-      "append": "33"
+      "append": "33+"
     },
     "lyricist": "かいりきベア",
     "composer": "かいりきベア",
@@ -7895,7 +7895,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "26",
-      "master": "32",
+      "master": "31+",
       "append": "34"
     },
     "lyricist": "ぬゆり",
@@ -7927,7 +7927,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "32",
+      "master": "31+",
       "append": "33"
     },
     "lyricist": "wotaku",
@@ -7943,7 +7943,7 @@
       "normal": "14",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "buzzG",
@@ -7960,7 +7960,7 @@
       "hard": "18",
       "expert": "25",
       "master": "30",
-      "append": "33"
+      "append": "33+"
     },
     "lyricist": "大漠波新",
     "composer": "大漠波新",
@@ -8071,7 +8071,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "ハチ",
@@ -8103,7 +8103,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "22",
-      "master": "27",
+      "master": "26+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -8183,7 +8183,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -8215,7 +8215,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "DECO*27",
@@ -8407,7 +8407,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "Azari",
@@ -8424,7 +8424,7 @@
       "hard": "17",
       "expert": "23",
       "master": "27",
-      "append": "25"
+      "append": "26"
     },
     "lyricist": "40mP",
     "composer": "40mP",
@@ -8583,7 +8583,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "21",
-      "master": "26",
+      "master": "25+",
       "append": "-"
     },
     "lyricist": "Orangestar",
@@ -8616,7 +8616,7 @@
       "hard": "18",
       "expert": "26",
       "master": "31",
-      "append": "33"
+      "append": "33+"
     },
     "lyricist": "ビートまりお×まろん、夕野ヨシミ (IOSYS)",
     "composer": "ZUN（上海アリス幻樂団）",
@@ -8632,7 +8632,7 @@
       "hard": "18",
       "expert": "26",
       "master": "31",
-      "append": "32"
+      "append": "32+"
     },
     "lyricist": "ビートまりお×まろん",
     "composer": "ZUN（上海アリス幻樂団）",
@@ -8646,7 +8646,7 @@
       "easy": "8",
       "normal": "13",
       "hard": "20",
-      "expert": "27",
+      "expert": "28",
       "master": "33",
       "append": "36"
     },
@@ -8679,7 +8679,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "煮ル果実",
@@ -8792,7 +8792,7 @@
       "hard": "19",
       "expert": "25",
       "master": "29",
-      "append": "29"
+      "append": "29+"
     },
     "lyricist": "柊マグネタイト",
     "composer": "ロシア民謡",
@@ -8839,7 +8839,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "いのうつはSA",
@@ -8870,7 +8870,7 @@
       "easy": "8",
       "normal": "14",
       "hard": "20",
-      "expert": "28",
+      "expert": "26",
       "master": "30",
       "append": "-"
     },
@@ -9047,7 +9047,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "ひらぎ",
@@ -9063,7 +9063,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "Benjamin Franklin",
@@ -9127,8 +9127,8 @@
       "normal": "13",
       "hard": "21",
       "expert": "28",
-      "master": "33",
-      "append": "36"
+      "master": "32+",
+      "append": "36+"
     },
     "lyricist": "STEAKA",
     "composer": "STEAKA",
@@ -9191,7 +9191,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "*Luna",
@@ -9272,7 +9272,7 @@
       "hard": "18",
       "expert": "25",
       "master": "30",
-      "append": "31"
+      "append": "30+"
     },
     "lyricist": "syudou・バルーン",
     "composer": "syudou・バルーン",
@@ -9351,7 +9351,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "Neru",
@@ -9415,7 +9415,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "稲葉曇",
@@ -9447,7 +9447,7 @@
       "normal": "15",
       "hard": "24",
       "expert": "31",
-      "master": "34",
+      "master": "34+",
       "append": "37"
     },
     "lyricist": "かいりきベア",
@@ -9607,7 +9607,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "23",
-      "master": "28",
+      "master": "29",
       "append": "-"
     },
     "lyricist": "せきこみごはん",
@@ -9703,7 +9703,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "28",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "かめりあ",
@@ -9831,7 +9831,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "DIVELA",
@@ -9863,7 +9863,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "30",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "ピノキオピー",
@@ -10023,7 +10023,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "40mP",
@@ -10279,7 +10279,7 @@
       "normal": "12",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "Aqu3ra",
@@ -10343,7 +10343,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "26",
-      "master": "30",
+      "master": "30+",
       "append": "-"
     },
     "lyricist": "すりぃ",
@@ -10392,7 +10392,7 @@
       "hard": "16",
       "expert": "22",
       "master": "27",
-      "append": "27"
+      "append": "27+"
     },
     "lyricist": "内緒のピアス",
     "composer": "内緒のピアス",
@@ -10407,8 +10407,8 @@
       "normal": "12",
       "hard": "18",
       "expert": "24",
-      "master": "29",
-      "append": "30"
+      "master": "29+",
+      "append": "30+"
     },
     "lyricist": "獅子志司",
     "composer": "獅子志司",
@@ -10439,7 +10439,7 @@
       "normal": "14",
       "hard": "19",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "sasakure.UK",
@@ -10711,7 +10711,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "40mP",
@@ -10727,7 +10727,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "内緒のピアス",
@@ -10775,8 +10775,8 @@
       "normal": "14",
       "hard": "21",
       "expert": "31",
-      "master": "34",
-      "append": "37"
+      "master": "34+",
+      "append": "37+"
     },
     "lyricist": "湊貴大(流星P)",
     "composer": "よみぃ",
@@ -10871,7 +10871,7 @@
       "normal": "14",
       "hard": "21",
       "expert": "27",
-      "master": "33",
+      "master": "33+",
       "append": "35"
     },
     "lyricist": "-",
@@ -10919,8 +10919,8 @@
       "normal": "14",
       "hard": "21",
       "expert": "29",
-      "master": "33",
-      "append": "36"
+      "master": "33+",
+      "append": "36+"
     },
     "lyricist": "-",
     "composer": "xi",
@@ -10936,7 +10936,7 @@
       "hard": "18",
       "expert": "25",
       "master": "30",
-      "append": "31"
+      "append": "31+"
     },
     "lyricist": "-",
     "composer": "M2U",
@@ -10952,7 +10952,7 @@
       "hard": "17",
       "expert": "24",
       "master": "28",
-      "append": "29"
+      "append": "29+"
     },
     "lyricist": "めろくる",
     "composer": "めろくる",
@@ -11015,7 +11015,7 @@
       "normal": "11",
       "hard": "17",
       "expert": "25",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "MIMI",
@@ -11063,7 +11063,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "24",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "椎名もた",
@@ -11079,7 +11079,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "23",
-      "master": "27",
+      "master": "28",
       "append": "-"
     },
     "lyricist": "椎名もた",
@@ -11143,7 +11143,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "26",
-      "master": "31",
+      "master": "31+",
       "append": "-"
     },
     "lyricist": "いのうつはSA",
@@ -11287,7 +11287,7 @@
       "normal": "12",
       "hard": "16",
       "expert": "22",
-      "master": "26",
+      "master": "25+",
       "append": "-"
     },
     "lyricist": "傘村トータ",
@@ -11399,7 +11399,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "28+",
       "append": "30"
     },
     "lyricist": "キタニタツヤ",
@@ -11479,7 +11479,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "23",
-      "master": "28",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "東京真中",
@@ -11495,7 +11495,7 @@
       "normal": "13",
       "hard": "19",
       "expert": "25",
-      "master": "29",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "Kanaria",
@@ -11527,7 +11527,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "25",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "ピノキオピー",
@@ -11639,7 +11639,7 @@
       "normal": "12",
       "hard": "17",
       "expert": "24",
-      "master": "28",
+      "master": "28+",
       "append": "-"
     },
     "lyricist": "Rulmry.",
@@ -11688,7 +11688,7 @@
       "hard": "21",
       "expert": "27",
       "master": "31",
-      "append": "34"
+      "append": "35"
     },
     "lyricist": "r-906",
     "composer": "r-906",
@@ -11735,7 +11735,7 @@
       "normal": "13",
       "hard": "18",
       "expert": "26",
-      "master": "29",
+      "master": "29+",
       "append": "-"
     },
     "lyricist": "パンタレイ",
@@ -11752,7 +11752,7 @@
       "hard": "18",
       "expert": "26",
       "master": "32",
-      "append": "35"
+      "append": "35+"
     },
     "lyricist": "ゆうゆ",
     "composer": "ゆうゆ",
@@ -11783,7 +11783,7 @@
       "normal": "13",
       "hard": "17",
       "expert": "23",
-      "master": "27",
+      "master": "27+",
       "append": "-"
     },
     "lyricist": "はるまきごはん",
@@ -11805,6 +11805,38 @@
     "lyricist": "Kai",
     "composer": "Kai",
     "sekai_singer": "初音ミク,花里みのり,桐谷遥,桃井愛莉,日野森雫",
+    "detail_fetched": true
+  },
+  "PERFECT GREEN。": {
+    "wiki_id": "c7ff977cca",
+    "group": "Vivid BAD SQUAD",
+    "difficulty": {
+      "easy": "6",
+      "normal": "12",
+      "hard": "17",
+      "expert": "24",
+      "master": "29+",
+      "append": "-"
+    },
+    "lyricist": "A4。",
+    "composer": "A4。",
+    "sekai_singer": "青柳冬弥,鏡音リン,小豆沢こはね,白石杏,東雲彰人",
+    "detail_fetched": true
+  },
+  "ダンサーインザバニー": {
+    "wiki_id": "b3d7539843",
+    "group": "ワンダーランズ×ショウタイム",
+    "difficulty": {
+      "easy": "6",
+      "normal": "12",
+      "hard": "16",
+      "expert": "24",
+      "master": "30",
+      "append": "-"
+    },
+    "lyricist": "宮守文学",
+    "composer": "宮守文学",
+    "sekai_singer": "神代類,KAITO,天馬司,鳳えむ,草薙寧々",
     "detail_fetched": true
   },
   "どんな結末がお望みだい？": {
