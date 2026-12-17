@@ -11839,6 +11839,22 @@
     "sekai_singer": "神代類,KAITO,天馬司,鳳えむ,草薙寧々",
     "detail_fetched": true
   },
+  "ミューテーション": {
+    "wiki_id": "e2e59d6b29",
+    "group": "Virtual Singer",
+    "difficulty": {
+      "easy": "6",
+      "normal": "12",
+      "hard": "16",
+      "expert": "23",
+      "master": "28+",
+      "append": "-"
+    },
+    "lyricist": "もくろ",
+    "composer": "もくろ",
+    "sekai_singer": null,
+    "detail_fetched": true
+  },
   "どんな結末がお望みだい？": {
     "wiki_id": "de408f6e84",
     "group": "ワンダーランズ×ショウタイム",
