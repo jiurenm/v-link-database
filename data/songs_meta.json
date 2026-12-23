@@ -11855,6 +11855,22 @@
     "sekai_singer": null,
     "detail_fetched": true
   },
+  "キラー（REMIX）": {
+    "wiki_id": "0d663b8886",
+    "group": "Virtual Singer",
+    "difficulty": {
+      "easy": "9",
+      "normal": "15",
+      "hard": "24",
+      "expert": "28",
+      "master": "33+",
+      "append": "35"
+    },
+    "lyricist": "夏代孝明",
+    "composer": "夏代孝明",
+    "sekai_singer": null,
+    "detail_fetched": true
+  },
   "どんな結末がお望みだい？": {
     "wiki_id": "de408f6e84",
     "group": "ワンダーランズ×ショウタイム",
