@@ -11871,6 +11871,22 @@
     "sekai_singer": null,
     "detail_fetched": true
   },
+  "まるで二重振り子のセカイ！": {
+    "wiki_id": "743f0f97ff",
+    "group": "Virtual Singer",
+    "difficulty": {
+      "easy": "9",
+      "normal": "15",
+      "hard": "24",
+      "expert": "31",
+      "master": "34",
+      "append": "37"
+    },
+    "lyricist": "霧四面体",
+    "composer": "霧四面体",
+    "sekai_singer": null,
+    "detail_fetched": true
+  },
   "どんな結末がお望みだい？": {
     "wiki_id": "de408f6e84",
     "group": "ワンダーランズ×ショウタイム",
