@@ -11887,6 +11887,38 @@
     "sekai_singer": null,
     "detail_fetched": true
   },
+  "BOSS": {
+    "wiki_id": "BOSS",
+    "group": "Virtual Singer",
+    "difficulty": {
+      "easy": "7",
+      "normal": "12",
+      "hard": "18",
+      "expert": "24",
+      "master": "30",
+      "append": "-"
+    },
+    "lyricist": "NIL",
+    "composer": "NIL",
+    "sekai_singer": null,
+    "detail_fetched": true
+  },
+  "メンタルチェンソー": {
+    "wiki_id": "10469e5bfe",
+    "group": "Leo/need",
+    "difficulty": {
+      "easy": "8",
+      "normal": "13",
+      "hard": "18",
+      "expert": "26",
+      "master": "30",
+      "append": "-"
+    },
+    "lyricist": "かいりきベア",
+    "composer": "かいりきベア",
+    "sekai_singer": "初音ミク,星乃一歌,天馬咲希,望月穂波,日野森志歩",
+    "detail_fetched": true
+  },
   "どんな結末がお望みだい？": {
     "wiki_id": "de408f6e84",
     "group": "ワンダーランズ×ショウタイム",
