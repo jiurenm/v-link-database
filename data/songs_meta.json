@@ -11919,6 +11919,38 @@
     "sekai_singer": "初音ミク,星乃一歌,天馬咲希,望月穂波,日野森志歩",
     "detail_fetched": true
   },
+  "クローバー♧クラブ -C♧C-": {
+    "wiki_id": "8744236b15",
+    "group": "MORE MORE JUMP！",
+    "difficulty": {
+      "easy": "7",
+      "normal": "13",
+      "hard": "18",
+      "expert": "24",
+      "master": "29",
+      "append": "-"
+    },
+    "lyricist": "ゆうゆ",
+    "composer": "ゆうゆ",
+    "sekai_singer": "MEIKO,花里みのり,桐谷遥,桃井愛莉,日野森雫",
+    "detail_fetched": true
+  },
+  "アイラ": {
+    "wiki_id": "d89d20da24",
+    "group": "Virtual Singer",
+    "difficulty": {
+      "easy": "8",
+      "normal": "13",
+      "hard": "17",
+      "expert": "23",
+      "master": "29+",
+      "append": "-"
+    },
+    "lyricist": "n-buna",
+    "composer": "n-buna",
+    "sekai_singer": null,
+    "detail_fetched": true
+  },
   "どんな結末がお望みだい？": {
     "wiki_id": "de408f6e84",
     "group": "ワンダーランズ×ショウタイム",
